@@ -1,0 +1,6 @@
+{
+  "name": "Saeed Ahmad Portfolio",
+  "description": "Portfolio of Saeed Ahmad, AI Generalist & Tech Solutions Specialist, featuring an interactive Gemini-powered AI Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
